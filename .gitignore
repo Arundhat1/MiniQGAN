@@ -1,0 +1,24 @@
+﻿__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit numpy binaries — they regenerate from scripts
+**/*.npz
+
+# But DO commit summaries, paired tables, and plots
+!**/*.png
+!**/summary_*.md
+!**/summary_*.json
+!**/paired_*.md
+!**/bp_summary.md
+!**/bp_slopes.json
